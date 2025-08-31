@@ -1,0 +1,12 @@
+[project]
+name = "cvtoys"
+version = "0.1.0"
+description = "provide useful tools for cv tasks, including feature visualizing..."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "torch",
+    "numpy<2",
+    "matplotlib",
+    "logging",
+]
