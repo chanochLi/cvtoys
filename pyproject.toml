@@ -8,5 +8,4 @@ dependencies = [
     "torch",
     "numpy<2",
     "matplotlib",
-    "logging",
 ]
